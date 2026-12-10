@@ -1,34 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>bruh</title>
-<style>
-  html, body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    height: 100%;
-    background: #000000;
-    overflow: hidden;
-  }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>alfots</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-  .msg {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    color: #ffffff;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    font-size: clamp(1rem, 3vw, 1.4rem);
-    text-align: center;
-    width: 90%;
-    max-width: 600px;
-  }
-</style>
+    body {
+      background: #000;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 40px;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 1000px;
+      gap: 60px;
+    }
+
+    h1 {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.8;
+      text-align: left;
+    }
+
+    .video-placeholder {
+      width: 400px;
+      height: 225px;
+      border: 1px solid #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #555;
+      font-size: 13px;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .video-placeholder video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    @media (max-width: 650px) {
+      .container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .video-placeholder {
+        width: 100%;
+        max-width: 400px;
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="msg">i promise im gonna do something with this</div>
+  <div class="container">
+
+    <h1>
+      i do video edits and draw!<br><br>
+      my contact info is:<br>
+      discord @alfots - alf@alfots.net
+    </h1>
+
+    <div class="video-placeholder">
+      <video autoplay loop muted playsinline controls>
+        <source src="centuries.mp4" type="video/mp4">
+      </video>
+    </div>
+
+  </div>
 </body>
 </html>
